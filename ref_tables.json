@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "fat_pct": { "M": [2, 6, 14, 18, 25], "F": [10, 14, 21, 25, 32] },
+  "bmi": { "M": [0, 18.5, 22, 25], "F": [0, 18.5, 22, 25] },
+  "wht5r": { "M": [0, 6.678, 7.347], "F": [0, 6.423, 7.06] },
+  "grid_fat_bmi": { "cols": 5, "rows": 4, "cells": [
+    { "x": 0, "y": 0, "w": 1, "h": 1, "color": "#00B050", "it": "ATLETICO MAGRO", "en": "LEAN ATHLETIC" },
+    { "x": 1, "y": 0, "w": 2, "h": 1, "color": "#92D050", "it": "ATLETICO", "en": "ATHLETIC" },
+    { "x": 3, "y": 0, "w": 1, "h": 1, "color": "#FFC000", "it": "MUSCOLOSO CICCIO", "en": "BULKY" },
+    { "x": 4, "y": 0, "w": 1, "h": 1, "color": "#FF0000", "it": "SOVRAPPESO", "en": "OVERWEIGHT" },
+    { "x": 0, "y": 1, "w": 1, "h": 2, "color": "#00B050", "it": "MUSCOLOSO MA MAGRO", "en": "LEAN MUSCULAR" },
+    { "x": 1, "y": 1, "w": 2, "h": 1, "color": "#00B050", "it": "MUSCOLOSO", "en": "MUSCULAR" },
+    { "x": 3, "y": 1, "w": 1, "h": 2, "color": "#00B050", "it": "IN FORMA", "en": "FIT" },
+    { "x": 4, "y": 1, "w": 1, "h": 1, "color": "#FFC000", "it": "LIEVEMENTE SOVRAPPESO", "en": "SLIGHTLY OVERWEIGHT" },
+    { "x": 1, "y": 2, "w": 1, "h": 1, "color": "#92D050", "it": "MAGRO E MUSCOLOSO", "en": "SLIM AND MUSCULAR" },
+    { "x": 2, "y": 2, "w": 1, "h": 1, "color": "#92D050", "it": "SOTTILE", "en": "SLENDER" },
+    { "x": 4, "y": 2, "w": 1, "h": 2, "color": "#00B0F0", "it": "FALSO MAGRO", "en": "SKINNY FAT" },
+    { "x": 0, "y": 3, "w": 1, "h": 1, "color": "#00B0F0", "it": "MAGRISSIMO", "en": "VERY THIN" },
+    { "x": 1, "y": 3, "w": 1, "h": 1, "color": "#00B0F0", "it": "MOLTO MAGRO", "en": "VERY LEAN" },
+    { "x": 2, "y": 3, "w": 2, "h": 1, "color": "#92D050", "it": "MAGRO", "en": "LEAN" }
+  ] },
+  "grid_fat_wht5r": { "cols": 5, "rows": 3, "cells": [
+    { "x": 0, "y": 0, "w": 1, "h": 1, "color": "#FFC000", "it": "ALTO", "en": "HIGH" },
+    { "x": 1, "y": 0, "w": 1, "h": 1, "color": "#FFC000", "it": "ALTO", "en": "HIGH" },
+    { "x": 2, "y": 0, "w": 1, "h": 1, "color": "#FFC000", "it": "ALTO", "en": "HIGH" },
+    { "x": 3, "y": 0, "w": 1, "h": 1, "color": "#C00000", "it": "MOLTO ALTO", "en": "VERY HIGH" },
+    { "x": 4, "y": 0, "w": 1, "h": 1, "color": "#FF0000", "it": "ESTREMO", "en": "EXTREME" },
+    { "x": 0, "y": 1, "w": 1, "h": 1, "color": "#FFFF00", "it": "MODERATO", "en": "MODERATE" },
+    { "x": 1, "y": 1, "w": 1, "h": 1, "color": "#FFFF00", "it": "MODERATO", "en": "MODERATE" },
+    { "x": 2, "y": 1, "w": 1, "h": 1, "color": "#FFFF00", "it": "MODERATO", "en": "MODERATE" },
+    { "x": 3, "y": 1, "w": 1, "h": 1, "color": "#FFFF00", "it": "MODERATO", "en": "MODERATE" },
+    { "x": 4, "y": 1, "w": 1, "h": 1, "color": "#FFC000", "it": "ALTO", "en": "HIGH" },
+    { "x": 0, "y": 2, "w": 1, "h": 1, "color": "#00B0F0", "it": "BASSO", "en": "LOW" },
+    { "x": 1, "y": 2, "w": 1, "h": 1, "color": "#00B0F0", "it": "BASSO", "en": "LOW" },
+    { "x": 2, "y": 2, "w": 1, "h": 1, "color": "#00B0F0", "it": "BASSO", "en": "LOW" },
+    { "x": 3, "y": 2, "w": 1, "h": 1, "color": "#00B050", "it": "IN FORMA", "en": "FIT" },
+    { "x": 4, "y": 2, "w": 1, "h": 1, "color": "#FFFF00", "it": "MODERATO", "en": "MODERATE" }
+  ] }
+}
