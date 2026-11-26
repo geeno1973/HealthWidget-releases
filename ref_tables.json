@@ -1,8 +1,10 @@
 {
-  "version": 1,
+  "version": 2,
   "fat_pct": { "M": [2, 6, 14, 18, 25], "F": [10, 14, 21, 25, 32] },
   "bmi": { "M": [0, 18.5, 22, 25], "F": [0, 18.5, 22, 25] },
   "wht5r": { "M": [0, 6.678, 7.347], "F": [0, 6.423, 7.06] },
+  "fat_scale": ["#1565C0", "#1976D2", "#428CD1", "#00A8CC", "#00BCD4", "#26C6DA", "#4DD0E1", "#80DEEA", "#A1EAE2", "#93CC22",
+    "#A8DB43", "#E0E442", "#FFEB3B", "#FFC107", "#FF9800", "#FF5722", "#F44336", "#E53935", "#D32F2F", "#B71C1C"],
   "grid_fat_bmi": { "cols": 5, "rows": 4, "cells": [
     { "x": 0, "y": 0, "w": 1, "h": 1, "color": "#00B050", "it": "ATLETICO MAGRO", "en": "LEAN ATHLETIC" },
     { "x": 1, "y": 0, "w": 2, "h": 1, "color": "#92D050", "it": "ATLETICO", "en": "ATHLETIC" },
